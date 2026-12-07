@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: Ronas Shop Core
- * Description: Business logic for Ronas Shop (orders, checkout, sale badget)
+ * Description: Business logic for Ronas Shop (orders, checkout, sale badge)
  * Version: 1.0.0
  * Author: Borzoo
  * Requires Plugins: woocommerce
