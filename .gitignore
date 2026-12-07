@@ -1,0 +1,14 @@
+# Ignore everything in wp-content
+/*
+
+# ...except these
+!/.gitignore
+!/readme.md
+
+!/themes/
+/themes/*
+!/themes/ronas-shop/
+
+!/plugins/
+/plugins/*
+!/plugins/ronas-shop-core/
