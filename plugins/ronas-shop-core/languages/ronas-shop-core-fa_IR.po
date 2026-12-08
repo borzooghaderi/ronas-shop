@@ -1,0 +1,57 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ronas Shop Core\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 09:54+0000\n"
+"PO-Revision-Date: 2026-12-08 10:14+0000\n"
+"Last-Translator: \n"
+"Language-Team: فارسی\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.11; wp-7.1.5; php-8.2.29\n"
+"X-Domain: ronas-shop-core"
+
+#: includes/class-ronas-checkout-fields.php:13
+msgid "Afternoon (12-17)"
+msgstr "بعداز ظهر (۱۲-۱۷)"
+
+#. Author of the plugin
+msgid "Borzoo"
+msgstr ""
+
+#. Description of the plugin
+msgid "Business logic for Ronas Shop (orders, checkout, sale badge)"
+msgstr "منطق کسب‌وکار فروشگاه Ronas (سفارش‌ها، فرایند ثبت سفارش و نشان تخفیف)"
+
+#: includes/class-ronas-admin-orders.php:29
+msgid "Delivery time"
+msgstr "زمان تحویل"
+
+#: includes/class-ronas-checkout-fields.php:14
+msgid "Evening (17-21)"
+msgstr "عصر (۱۷-۲۱)"
+
+#: includes/class-ronas-admin-orders.php:31
+#: includes/class-ronas-checkout-fields.php:53
+msgid "Gift message"
+msgstr "پیام هدیه"
+
+#: includes/class-ronas-checkout-fields.php:68
+msgid "Gift message must be 100 characters or fewer."
+msgstr "پیام هدیه باید ۱۰۰ کاراکتر یا کمتر باشد."
+
+#: includes/class-ronas-checkout-fields.php:12
+msgid "Morning (9-12)"
+msgstr "صبح (۹-۱۲)"
+
+#: includes/class-ronas-checkout-fields.php:44
+msgid "Preferred delivery time"
+msgstr "زمان تحویل"
+
+#. Name of the plugin
+msgid "Ronas Shop Core"
+msgstr ""
