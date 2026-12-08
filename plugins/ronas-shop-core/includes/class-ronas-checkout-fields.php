@@ -6,11 +6,14 @@ if (!defined('ABSPATH')) {
 
 class Ronas_Checkout_Fields
 {
-    public const DELIVERY_TIMES = [
-        'morning' => 'صبح (۹ تا ۱۲)',
-        'afternoon' => 'بعدازظهر (۱۲ تا ۱۷)',
-        'evening' => 'عصر (۱۷ تا ۲۱)',
-    ];
+    public static function get_delivery_times()
+    {
+        return [
+            'morning' => __('Morning (9-12)', 'ronas-shop-core'),
+            'afternoon' => __('Afternoon (12-17)', 'ronas-shop-core'),
+            'evening' => __('Evening (17-21)', 'ronas-shop-core'),
+        ];
+    }
 
     public function __construct()
     {
@@ -29,7 +32,7 @@ class Ronas_Checkout_Fields
 
         $delivery_options = [];
 
-        foreach (self::DELIVERY_TIMES as $value => $label) {
+        foreach (self::get_delivery_times() as $value => $label) {
             $delivery_options[] = [
                 'value' => $value,
                 'label' => $label
@@ -38,7 +41,7 @@ class Ronas_Checkout_Fields
 
         woocommerce_register_additional_checkout_field([
             'id' => 'ronas/delivery-time',
-            'label' => 'زمان ترجیحی تحویل',
+            'label' => __('Preferred delivery time', 'ronas-shop-core'),
             'location' => 'order',
             'type' => 'select',
             'required' => true,
@@ -47,7 +50,7 @@ class Ronas_Checkout_Fields
 
         woocommerce_register_additional_checkout_field([
             'id' => 'ronas/gift-message',
-            'label' => 'پیام هدیه',
+            'label' => __('Gift message', 'ronas-shop-core'),
             'location' => 'order',
             'type' => 'text',
             'required' => false,
@@ -62,7 +65,7 @@ class Ronas_Checkout_Fields
     public function validate_gift_message($value, $field)
     {
         if (mb_strlen($value) > 100) {
-            return new WP_Error('ronas_gift_message_too_long', 'پیام هدیه نباید بیشتر از ۱۰۰ کاراکتر باشد.');
+            return new WP_Error('ronas_gift_message_too_long', __('Gift message must be 100 characters or fewer.', 'ronas-shop-core'));
         }
 
         return true;

@@ -26,9 +26,9 @@ class Ronas_Admin_Orders
 
     public function add_column($columns)
     {
-        $columns['ronas_delivery_time'] = 'زمان تحویل';
+        $columns['ronas_delivery_time'] = __('Delivery time', 'ronas-shop-core');
 
-        $columns['ronas_gift_message'] = 'پیام هدیه';
+        $columns['ronas_gift_message'] = __('Gift message', 'ronas-shop-core');
 
         return $columns;
     }
@@ -57,7 +57,7 @@ class Ronas_Admin_Orders
             return;
         }
 
-        $label = Ronas_Checkout_Fields::DELIVERY_TIMES[$value] ?? $value;
+        $label = Ronas_Checkout_Fields::get_delivery_times()[$value] ?? $value;
 
         echo esc_html($label);
 

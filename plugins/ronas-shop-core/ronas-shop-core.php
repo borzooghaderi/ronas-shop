@@ -5,6 +5,8 @@
  * Version: 1.0.0
  * Author: Borzoo
  * Requires Plugins: woocommerce
+ * Text Domain: ronas-shop-core
+ * Domain Path: /languages
  */
 
 if (!defined('ABSPATH')) {
@@ -24,4 +26,15 @@ new Ronas_Checkout_Fields();
 new Ronas_Sale_Badge();
 new Ronas_Rest_Api();
 new Ronas_Admin_Orders();
+
+function ronas_shop_core_load_plugin_textdomain()
+{
+    load_plugin_textdomain(
+        'ronas-shop-core',
+        false,
+        dirname(plugin_basename(__FILE__)) . '/languages'
+    );
+}
+
+add_action('init', 'ronas_shop_core_load_plugin_textdomain');
 
