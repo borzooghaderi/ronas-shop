@@ -5,13 +5,15 @@ A WooCommerce store built with a custom classic theme and a custom functionality
 ## Features
 
 ### Plugin — `ronas-shop-core`
-- **Custom checkout fields** — a required *delivery time* select and an optional *gift message*, registered with the WooCommerce Blocks Additional Checkout Fields API, with server-side validation (max 100 characters, multibyte-safe for Persian text).
+
+- **Custom checkout fields** — a required _delivery time_ select and an optional _gift message_, registered with the WooCommerce Blocks Additional Checkout Fields API, with server-side validation (max 100 characters, multibyte-safe for Persian text).
 - **Admin order columns** — delivery time and gift message shown in the orders list (HPOS `wc-orders` screen).
 - **Percentage sale badge** — replaces the default "Sale!" badge with the discount percentage; for variable products it shows the highest discount across variations.
 - **Custom REST endpoint** — `GET /wp-json/ronas/v1/orders` returns the latest orders, restricted to users with the `manage_woocommerce` capability.
-- **Order completed email** — notifies the site admin when an order status changes to *completed*.
+- **Order completed email** — notifies the site admin when an order status changes to _completed_.
 
 ### Theme — `ronas-shop`
+
 - Custom classic theme with WooCommerce template overrides (shop archive, single product).
 - Homepage with featured in-stock products (`wc_get_products`), product categories and latest products.
 - Promo section editable from the **Customizer** (title, text, button text, button URL) with sanitized settings.
@@ -87,7 +89,10 @@ curl -u "username:application-password" https://example.com/wp-json/ronas/v1/ord
 
 ## Screenshots
 
-_Coming soon._
+![Homepage Hero](./screenshots/Homepage-hero.png)
+![Homepage Promo](./screenshots/Homepage-promo.png)
+![Checkout Page](./screenshots/Checkoutpage.png)
+![Dashboard Fields](./screenshots/Dashboard-fields.png)
 
 ## Author
 
