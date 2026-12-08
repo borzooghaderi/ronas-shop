@@ -378,30 +378,40 @@ footer {
     }
 }
 
+@media (max-width: 576px) {
+    .featured-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
 .custom-card {
     display: grid;
 }
 
 .home-promo {
     margin: 40px 0;
-    background-color: #0073aa;
+    background-color: #6D6BD0;
     border-radius: 16px;
     padding: 45px;
     text-align: center;
 }
 
-.home-promo h3 {
+.home-promo h2 {
     color: whitesmoke;
+    font-size: 28px;
+    font-weight: 400;
 }
 
 .promo-text {
-    font-size: 19px;
+    font-size: 52px;
+    font-weight: 800;
     color: whitesmoke;
 }
 
 .promo-button {
-    background-color: chocolate;
+    background-color: #FE599D;
     color: #ddd;
+    font-size: 22px;
     display: inline-block;
     padding: 15px;
     border-radius: 15px;
