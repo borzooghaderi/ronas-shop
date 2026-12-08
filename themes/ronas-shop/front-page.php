@@ -79,7 +79,7 @@ get_header();
     if ($promo_title) {
 
         echo '<section class="home-promo">';
-        echo '<h3>' . esc_html($promo_title) . '</h3>';
+        echo '<h2>' . esc_html($promo_title) . '</h2>';
         echo '<p class="promo-text">' . nl2br(esc_html($promo_text)) . '</p>';
         echo '<a class="promo-button" href="' . esc_url($promo_link) . '">' . esc_html($promo_button) . '</a>';
         echo '</section>';
