@@ -23,12 +23,7 @@ function ronas_shop_load_more_products()
     ob_start();
 
     foreach ($more_products as $product) {
-        echo '<div class="custom-card">';
-        echo wp_kses_post($product->get_image());
-        echo '<h3>' . esc_html($product->get_name()) . '</h3>';
-        echo wp_kses_post($product->get_price_html());
-        echo '<a href="' . esc_url($product->get_permalink()) . '">See  Product</a>';
-        echo '</div>';
+        ronas_shop_product_card($product);
     }
 
     $html = ob_get_clean();

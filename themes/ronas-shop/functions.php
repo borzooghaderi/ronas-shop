@@ -31,7 +31,29 @@ function ronas_shop_assets()
         [],
         '1.0.0'
     );
+
+    if (is_front_page()) {
+
+        wp_enqueue_script(
+            'ronas-load-more',
+            get_template_directory_uri() . '/assets/js/load-more.js',
+            [],
+            '1.0.0',
+            true
+        );
+
+        wp_localize_script(
+            'ronas-load-more',
+            'ronasLoadMore',
+            array(
+                'ajax_url' => admin_url('admin-ajax.php'),
+                'nonce' => wp_create_nonce('ronas_load_more'),
+            )
+        );
+    }
 }
+
+
 
 add_action('wp_enqueue_scripts', 'ronas_shop_assets');
 
@@ -173,5 +195,14 @@ add_filter('loop_shop_per_page', 'ronas_shop_new_products_per_page');
 
 require_once get_template_directory() . '/inc/ajax-load-more.php';
 
+function ronas_shop_product_card($product)
+{
+    echo '<div class="custom-card">';
+    echo wp_kses_post($product->get_image());
+    echo '<h3>' . esc_html($product->get_name()) . '</h3>';
+    echo wp_kses_post($product->get_price_html());
+    echo '<a href="' . esc_url($product->get_permalink()) . '">See  Product</a>';
+    echo '</div>';
+}
 
 

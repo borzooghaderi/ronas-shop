@@ -56,12 +56,7 @@ get_header();
         echo '</div>';
         echo '<div class="featured-cards">';
         foreach ($featured_products as $product) {
-            echo '<div class="custom-card">';
-            echo wp_kses_post($product->get_image());
-            echo '<h3>' . esc_html($product->get_name()) . '</h3>';
-            echo wp_kses_post($product->get_price_html());
-            echo '<a href="' . esc_url($product->get_permalink()) . '">See  Product</a>';
-            echo '</div>';
+            ronas_shop_product_card($product);
         }
         echo '</div>';
         echo '</section>';
@@ -96,7 +91,24 @@ get_header();
             <p>Discover our latest collection</p>
         </div>
 
-        <?php echo do_shortcode('[products limit="4" columns="4" orderby="date" order="DESC"]'); ?>
+        <div class="featured-cards" id="latest-products">
+            <?php
+            $latest_products = wc_get_products(array(
+                'limit' => 4,
+                'page' => 1,
+                'order' => 'DESC',
+                'orderby' => 'date',
+                'status' => 'publish'
+            ));
+
+            foreach ($latest_products as $product) {
+                ronas_shop_product_card($product);
+            }
+
+            ?>
+        </div>
+
+        <button class="load-more-button" data-page="2">Load More</button>
 
     </section>
 
