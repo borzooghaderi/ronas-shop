@@ -171,7 +171,7 @@ function ronas_shop_new_products_per_page()
 
 add_filter('loop_shop_per_page', 'ronas_shop_new_products_per_page');
 
-
+require_once get_template_directory() . '/inc/ajax-load-more.php';
 
 
 
