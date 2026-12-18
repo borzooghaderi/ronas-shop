@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Ronas Shop Core\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 09:54+0000\n"
-"PO-Revision-Date: 2026-12-08 10:14+0000\n"
+"PO-Revision-Date: 2026-12-16 15:16+0000\n"
 "Last-Translator: \n"
 "Language-Team: فارسی\n"
 "Language: fa_IR\n"
@@ -34,6 +34,10 @@ msgstr "زمان تحویل"
 #: includes/class-ronas-checkout-fields.php:14
 msgid "Evening (17-21)"
 msgstr "عصر (۱۷-۲۱)"
+
+#: includes/class-ronas-free-delivery.php:24
+msgid "Free delivery for orders over 2,000,000 Toman"
+msgstr "ارسال رایگان برای سفارشات بالاتر از ۲٬۰۰۰٬۰۰۰ تومان"
 
 #: includes/class-ronas-admin-orders.php:31
 #: includes/class-ronas-checkout-fields.php:53

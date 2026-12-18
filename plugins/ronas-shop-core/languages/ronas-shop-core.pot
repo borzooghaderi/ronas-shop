@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ronas Shop Core\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 09:54+0000\n"
+"POT-Creation-Date: 2026-12-16 15:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -34,6 +34,10 @@ msgstr ""
 
 #: includes/class-ronas-checkout-fields.php:14
 msgid "Evening (17-21)"
+msgstr ""
+
+#: includes/class-ronas-free-delivery.php:24
+msgid "Free delivery for orders over 2,000,000 Toman"
 msgstr ""
 
 #: includes/class-ronas-admin-orders.php:31

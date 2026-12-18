@@ -86,52 +86,6 @@ add_action(
     25
 );
 
-add_action(
-    'woocommerce_single_product_summary',
-    'free_delivery',
-    26
-);
-
-function free_delivery()
-{
-    $product_id = get_the_ID();
-    $product = wc_get_product($product_id);
-
-    if (!$product) {
-        return;
-    }
-
-    if ($product->is_type('variable')) {
-
-        foreach ($product->get_children() as $variation_id) {
-
-            $variation = wc_get_product($variation_id);
-
-            if (!$variation) {
-                continue;
-            }
-
-            $regular_price = $variation->get_regular_price();
-
-            if ($regular_price && $regular_price > 2000000) {
-                echo '<p class="free-delivery-message">';
-                echo esc_html('ارسال رایگان برای خریدهای بالای ۲ میلیون تومان');
-                echo '</p>';
-
-                break;
-            }
-        }
-
-    } else {
-
-        if ($product && $product->get_regular_price() > 2000000) {
-            echo '<p class="free-delivery-message">';
-            echo esc_html('ارسال رایگان برای خریدهای بالای ۲ میلیون تومان');
-            echo "</p>";
-        }
-    }
-}
-
 function ronas_shop_customize_register($wp_customize)
 {
     $wp_customize->add_section('ronas_promo', [

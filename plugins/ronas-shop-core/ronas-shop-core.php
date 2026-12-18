@@ -20,12 +20,15 @@ require_once RONAS_SHOP_CORE_PATH . 'includes/class-ronas-checkout-fields.php';
 require_once RONAS_SHOP_CORE_PATH . 'includes/class-ronas-sale-badge.php';
 require_once RONAS_SHOP_CORE_PATH . 'includes/class-ronas-rest-api.php';
 require_once RONAS_SHOP_CORE_PATH . 'includes/class-ronas-admin-orders.php';
+require_once RONAS_SHOP_CORE_PATH . 'includes/class-ronas-free-delivery.php';
 
 new Ronas_Order_Emails();
 new Ronas_Checkout_Fields();
 new Ronas_Sale_Badge();
 new Ronas_Rest_Api();
 new Ronas_Admin_Orders();
+new Ronas_Free_Delivery();
+
 
 function ronas_shop_core_load_plugin_textdomain()
 {
